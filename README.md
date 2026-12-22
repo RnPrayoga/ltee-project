@@ -65,3 +65,5 @@ from the Long-Term Evolution Experiment (population Ara-3, generations 5,000,
 <https://doi.org/10.6084/m9.figshare.7726454> (file `sub.tar.gz`, CC0).
 Reference genome: *E. coli* B str. REL606, GenBank CP000819.1 (NCBI).
 Details, sample sheet and checksums are in `metadata/`.
+
+Practice project from the Reproducible and Open Science lessons.
