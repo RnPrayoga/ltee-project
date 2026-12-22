@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "ltee-project"
+abstract: "A repoducible analysis project  fot  LTEE variant calling"
+type: software
+authors:
+  - given-names: "Capt"
+    family-names: "Stark"
+    email: "you@example.org"
+repository-code: "https://github.com/RnPrayoga/ltee-project"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-22"
