@@ -67,3 +67,7 @@ Reference genome: *E. coli* B str. REL606, GenBank CP000819.1 (NCBI).
 Details, sample sheet and checksums are in `metadata/`.
 
 Practice project from the Reproducible and Open Science lessons.
+
+## Get the data
+
+    pixi exec python scripts/download_data.py
