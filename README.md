@@ -1,5 +1,8 @@
 # ltee-project
 
+
+[![DOI](https://zenodo.org/badge/github/1506978902.svg)](https://doi.org/10.5281/zenodo.25595951)
+
 A reproducible analysis project for LTEE variant calling
 
 Author: Raden Nimi Prayoga Eka Satria
