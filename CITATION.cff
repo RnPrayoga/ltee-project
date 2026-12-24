@@ -7,7 +7,7 @@ authors:
   - given-names: "Prayoga"
     family-names: "Eka"
     email: "prayoga13eka@gmail.com"
-    orcid: "https://orcid.org/0000-0002-1825-0097"
+    orcid: "https://orcid.org/0009-0009-0518-1860"
 repository-code: "https://github.com/RnPrayoga/ltee-project"
 license: MIT
 version: 0.1.0
@@ -28,4 +28,4 @@ references:
     start: 165
     end: 170
     year: 2016
-    doi: "10.5072/zenodo.669421"
+    doi: "10.1038/nature18959"

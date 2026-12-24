@@ -1,7 +1,7 @@
 ---
 title: "Mutations in the Long-Term Evolution Experiment"
 subtitle: "Variant calling on three *E. coli* clones from population Ara-3"
-author: "Ada Lovelace"
+author: "Raden Nimi Prayoga Eka Satria"
 date: today
 format:
   html:
@@ -40,7 +40,7 @@ import pandas as pd
 
 from scripts.fastq_stats import quality_by_position, summarize
 
-samples = pd.read_csv("metadata/samples.tsv", sep="\t")
+samples = pd.read_csv("metadata/samples.tsv", sep="\t", keep_default_na=False)
 fastq_files = list(samples["fastq_1"]) + list(samples["fastq_2"])
 ```
 

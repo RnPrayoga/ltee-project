@@ -1,8 +1,8 @@
 # ltee-project
 
-A repoducible analysis project  fot  LTEE variant calling
+A reproducible analysis project for LTEE variant calling
 
-Author: Capt Stark
+Author: Raden Nimi Prayoga Eka Satria
 
 ## Reproduce the results
 
@@ -45,6 +45,14 @@ from the Long-Term Evolution Experiment (population Ara-3, generations 5,000,
 Reference genome: *E. coli* B str. REL606, GenBank CP000819.1 (NCBI).
 Details, sample sheet and checksums are in `metadata/`.
 
+## Get the data
+
+    pixi exec python scripts/download_data.py
+
+## Container
+
+Docker image built from pixi.lock: `docker build --platform linux/amd64 -f containers/Dockerfile --build-arg ENV_NAME=pipeline -t ltee-project:0.1.0 .`
+
 ## How to cite
 
 See `CITATION.cff`. GitHub shows a "Cite this repository" button for it.
@@ -53,25 +61,8 @@ See `CITATION.cff`. GitHub shows a "Cite this repository" button for it.
 
 MIT, see `LICENSE`.
 
+Practice project from the Reproducible and Open Science lessons.
+
 ---
 Project layout generated from the Reproducible and Open Science project template
 (<https://github.com/khan-lab/cbio7501-f26/tree/main/templates/cookiecutter-repro-project>).
-
-## Data
-
-Raw reads: a subset (175,000 read pairs per sample) of three *E. coli* clones
-from the Long-Term Evolution Experiment (population Ara-3, generations 5,000,
-15,000 and 50,000), prepared by Data Carpentry:
-<https://doi.org/10.6084/m9.figshare.7726454> (file `sub.tar.gz`, CC0).
-Reference genome: *E. coli* B str. REL606, GenBank CP000819.1 (NCBI).
-Details, sample sheet and checksums are in `metadata/`.
-
-Practice project from the Reproducible and Open Science lessons.
-
-## Get the data
-
-    pixi exec python scripts/download_data.py
-
-## Container
-
-Docker image built from pixi.lock: `docker build --platform linux/amd64 -f containers/Dockerfile --build-arg ENV_NAME=pipeline -t ltee-project:0.1.0 .`

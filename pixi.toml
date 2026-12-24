@@ -2,8 +2,8 @@
 # Pixi records the exact versions it installed in pixi.lock (commit both).
 [workspace]
 name = "ltee-project"
-description = "A repoducible analysis project  fot  LTEE variant calling"
-authors = ["Capt Stark <you@example.org>"]
+description = "A reproducible analysis project for LTEE variant calling"
+authors = ["Raden Nimi Prayoga Eka Satria <prayoga13eka@gmail.com>"]
 channels = ["conda-forge", "bioconda"]
 platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
 version = "0.1.0"
