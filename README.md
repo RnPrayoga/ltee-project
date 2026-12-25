@@ -20,6 +20,26 @@ pixi run reproduce    # downloads the raw data and rebuilds every result
 `pixi run reproduce` must work on a fresh clone of this repository. A GitHub
 Action (`.github/workflows/reproduce.yml`) checks that on every push.
 
+## Hardware
+
+- **Platforms:** Linux (`linux-64`, including WSL2 Ubuntu) and macOS (`osx-arm64`, `osx-64`). The `pipeline` environment is not built for native `win-64`; on Windows, run via WSL2 or Docker.
+- **Compute:** 4 CPU cores recommended (matching `snakemake --cores 4`); no GPU required. Tested in GitHub Actions on `ubuntu-latest` (timeout 60 minutes).
+- **Memory & disk:** ~4 GB RAM and ~3–5 GB free disk space are typically sufficient for the Pixi environment, raw reads, intermediate files, and outputs.
+
+## Expected outputs
+
+Running `pixi run reproduce` generates the following untracked outputs (ignored by Git):
+
+- `reports/ltee-report.html` — self-contained Quarto report summarizing read quality, variant counts, and depth-threshold sensitivity (depths 2, 5, 10, and 15).
+- `results/qc/fastqc/` and `results/qc/multiqc/` — FastQC and MultiQC read quality reports.
+- `results/vcf/` — variant calls produced by the Snakemake workflow (and `results/nextflow/vcf/` or `results/shell-script/` when running `run-nextflow` or `variant-calling`).
+
+Verified variant counts at minimum depth 2:
+
+- `SRR2584863`: 25 variants
+- `SRR2584866`: 775 variants
+- `SRR2589044`: 10 variants
+
 ## What is where
 
 | Folder | What goes in it | Rule |
